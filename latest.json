@@ -1,1 +1,7 @@
-{"version": "0.0.0", "url": "", "sha256": "0000000000000000000000000000000000000000000000000000000000000000", "notes": ""}
+{
+  "version": "0.1.1",
+  "url": "https://github.com/mugenvtcontact-cmd/ZuboraExplorer-releases/releases/download/v0.1.1/ZuboraExplorer-0.1.1.zip",
+  "sha256": "0d4243ef598a784c85c34da451bd6f9696bfefd9560244fc1b37f0a4410c5b44",
+  "sig": "44a7dc38e499e9ea9c22ca3c801b4a4325efd08ce5071de8a459381632ae6f598532a91e8e0f844239a3b45547225855009e5d22987defd6f9ee6c09d8bf6cd3",
+  "notes": "ずぼらえくすぷろーらーの最初の版"
+}
