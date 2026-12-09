@@ -1,7 +1,7 @@
 {
-  "version": "0.1.1",
-  "url": "https://github.com/mugenvtcontact-cmd/ZuboraExplorer-releases/releases/download/v0.1.1/ZuboraExplorer-0.1.1.zip",
-  "sha256": "0d4243ef598a784c85c34da451bd6f9696bfefd9560244fc1b37f0a4410c5b44",
-  "sig": "44a7dc38e499e9ea9c22ca3c801b4a4325efd08ce5071de8a459381632ae6f598532a91e8e0f844239a3b45547225855009e5d22987defd6f9ee6c09d8bf6cd3",
-  "notes": "ずぼらえくすぷろーらーの最初の版"
+  "version": "0.2.0",
+  "url": "https://github.com/mugenvtcontact-cmd/ZuboraExplorer-releases/releases/download/v0.2.0/ZuboraExplorer-0.2.0.zip",
+  "sha256": "94542f6072b69abf5d9405b0581ee4ce9b3821abbd9415225c9d2c165152e312",
+  "sig": "2eedc9bc696cfee79aa17dbcb3cafb315ad3de693e81bfcb36878bd65b278757f5bf82fa67877ebec87d7d5d47315b02cab6cf9ea356399727200182de6501da",
+  "notes": "新しい見た目 (上のバーを Windows 標準と同じ作りに) ・外付けドライブの扱い・更新は押した時だけ・更新に署名"
 }
